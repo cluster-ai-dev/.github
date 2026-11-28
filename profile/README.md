@@ -38,6 +38,30 @@ flowchart TD
 
 *Conceptual architecture; not a live service status diagram.*
 
+## Platform capabilities
+
+| Capability | Technology |
+| --- | --- |
+| Advanced language inference | Qwen3.5-397B |
+| Educational assistance | Qwen3-32B |
+| Image synthesis | SDXL-Turbo |
+| Distributed compute | Linux / RPC |
+| Observability | Prometheus / Grafana (planned rollout) |
+
+## Engineering lifecycle
+
+```mermaid
+flowchart LR
+    I[Issue] --> B[Topic branch]
+    B --> P[Pull request]
+    P --> C[CI validation]
+    C --> R[Peer review]
+    R --> M[Merge]
+    M --> D[Approved deployment]
+```
+
+Production deployments are separately authorized. Repository CI does not imply live cluster availability.
+
 ## Engineering workspace
 
 | Repository | Responsibility |
@@ -49,6 +73,11 @@ flowchart TD
 | [Monitoring](https://github.com/cluster-ai-dev/monitoring) | Metrics and performance |
 
 Internal repositories require authorized access.
+
+## Team standards
+
+- [Contribution guidelines](https://github.com/cluster-ai-dev/.github/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/cluster-ai-dev/.github/blob/main/SECURITY.md)
 
 ## Principles
 
