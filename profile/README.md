@@ -2,91 +2,75 @@
 
 # SSPVC.AI
 
-### Distributed AI Infrastructure
-**Research · Education · Engineering**
+### Applied AI Infrastructure for Education
 
-![Linux](https://img.shields.io/badge/Linux-Infrastructure-24292f?logo=linux&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Distributed%20Inference-24292f)
-![Nodes](https://img.shields.io/badge/Compute-4%20nodes-24292f)
+**Student-led engineering initiative · Dobruška, Czech Republic**
 
-*Building a self-hosted platform for practical artificial intelligence.*
+Building practical experience in artificial intelligence, distributed systems and responsible infrastructure operations.
 
 </div>
 
 ---
 
-## Overview
+## Mission
 
-SSPVC.AI brings together distributed language model inference, image generation and web-based AI services in an educational compute cluster.
+SSPVC.AI develops a self-hosted AI environment for educational experimentation, technical skills development and applied research. Our work connects software engineering, Linux administration, hardware integration and AI inference.
 
-| Compute | Intelligence | Operations |
-| :--- | :--- | :--- |
-| Four compute nodes | Large language models | Infrastructure as code |
-| Linux-based systems | Image generation | Monitoring and recovery |
-| Distributed processing | Educational applications | Technical documentation |
+## Infrastructure at a glance
+
+| Compute nodes | Logical CPU threads | Visible memory | Shared filesystem |
+| :---: | :---: | :---: | :---: |
+| 4 | 144 | 859 GiB | 3.3 TiB |
+
+*Last recorded configuration before infrastructure relocation; current operational readiness is pending verification.*
+
+## Platform portfolio
+
+| Workstream | Scope |
+| --- | --- |
+| Ultra | Distributed Qwen3.5-397B inference |
+| Education | Qwen3-32B educational assistant |
+| Image generation | SDXL-Turbo |
+| Web platform | AI interaction and educational tools |
+| Observability | Prometheus-based monitoring under development |
 
 ## Architecture
 
 ```mermaid
 flowchart TD
-    U[Users] --> W[Web platform]
-    W --> A[AI inference services]
-    A --> C[Distributed compute cluster]
-    C --> S[Shared model storage]
-    M[Observability - planned] -.-> C
+ U[Educational users] --> W[Web platform]
+ W --> A[Language inference]
+ W --> I[Image generation]
+ A --> C[Distributed compute]
+ I --> C
+ C --> S[Shared model storage]
+ M[Monitoring planned] -.-> C
 ```
 
-*Conceptual architecture; not a live service status diagram.*
+Conceptual architecture, not live service status.
 
-## Platform capabilities
+## Engineering assurance
 
-| Capability | Technology |
-| --- | --- |
-| Advanced language inference | Qwen3.5-397B |
-| Educational assistance | Qwen3-32B |
-| Image synthesis | SDXL-Turbo |
-| Distributed compute | Linux / RPC |
-| Observability | Prometheus / Grafana (planned rollout) |
+We maintain controlled source repositories, automated configuration checks, peer-review guidelines and documented change management. Deployment, security and performance validation remain separate from repository CI.
 
-## Engineering lifecycle
+[Contribution guidelines](https://github.com/cluster-ai-dev/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/cluster-ai-dev/.github/blob/main/SECURITY.md)
 
-```mermaid
-flowchart LR
-    I[Issue] --> B[Topic branch]
-    B --> P[Pull request]
-    P --> C[CI validation]
-    C --> R[Peer review]
-    R --> M[Merge]
-    M --> D[Approved deployment]
-```
+## Development priorities
 
-Production deployments are separately authorized. Repository CI does not imply live cluster availability.
+1. Revalidate infrastructure following relocation.
+2. Integrate and validate the web platform.
+3. Establish measured performance and energy baselines.
+4. Connect authenticated operational monitoring.
+5. Evaluate hardware acceleration and educational pilot opportunities.
 
-## Engineering workspace
+## Industry engagement
 
-| Repository | Responsibility |
-| --- | --- |
-| [Documentation](https://github.com/cluster-ai-dev/documentation) | Architecture and operating procedures |
-| [Infrastructure](https://github.com/cluster-ai-dev/infrastructure) | Configuration and deployment |
-| [Web platform](https://github.com/cluster-ai-dev/web-platform) | User interface and API |
-| [AI engine](https://github.com/cluster-ai-dev/ai-engine) | Model management and inference |
-| [Monitoring](https://github.com/cluster-ai-dev/monitoring) | Metrics and performance |
+We welcome exploratory discussions with technology organizations interested in educational AI, hardware evaluation, technical mentoring and practical student engineering projects. Potential cooperation is subject to mutual agreement and appropriate school approval.
 
-Internal repositories require authorized access.
+## Česká verze
 
-## Team standards
-
-- [Contribution guidelines](https://github.com/cluster-ai-dev/.github/blob/main/CONTRIBUTING.md)
-- [Security policy](https://github.com/cluster-ai-dev/.github/blob/main/SECURITY.md)
-
-## Principles
-
-Reliability · Reproducibility · Security · Responsible resource management
+SSPVC.AI je studentská technická iniciativa zaměřená na vlastní infrastrukturu umělé inteligence pro vzdělávání, praktickou výuku a rozvoj odborných dovedností. Propojujeme správu serverů, distribuované výpočty a vývoj softwaru. Jsme otevřeni jednání o odborných konzultacích, testování technologií a vzdělávacích projektech.
 
 ---
 
-<div align="center">
-
-**SSPVC.AI** · Educational AI infrastructure
-
-</div>
+**SSPVC.AI · Engineering with purpose**
